@@ -141,7 +141,6 @@ output content
 | Function / Keyword | Description | Example |
 | :--- | :--- | :--- |
 | `output(...)` | Prints values with optional `end` and `flush` | `output("Hi", end=" ", flush=true)` |
-| `input(...)` | Reads a line from standard input | `var name = input("Name: ")` |
 | `int()`, `float()`, `str()` | Explicit type casting | `var n = int("123")` |
 | `len(x)` | Returns length of an array or string | `len([1, 2, 3])` |
 | `min(...)`, `max(...)` | Minimum / maximum of arguments or array | `max(10, 25, 7)` |
@@ -336,29 +335,16 @@ output content
 | :--- | :--- | :--- |
 
 | `output(...)` | Выводит значения с необязательными `end` и `flush` | `output("Привет", end=" ", flush=true)` |
-
-| `input(...)` | Считывает строку из стандартного ввода | `var name = input("Имя: ")` |
-
 | `int()`, `float()`, `str()` | Явное приведение типов | `var n = int("123")` |
-
 | `len(x)` | Возвращает длину массива или строки | `len([1, 2, 3])` |
-
 | `min(...)`, `max(...)` | Минимум/максимум аргументов или массива | `max(10, 25, 7)` |
-
 | `set(arr)` | Удаляет дубликаты, сохраняя порядок | `set([1, 2, 2, 3])` |
-
 | `sort(arr)` / `.sort()` | Возвращает отсортированную копию / сортирует массив на месте | `arr.sort()` |
-
 | `reverse(arr)` / `.reverse()` | Возвращает обратную копию / обратную сортировку на месте | `reverse("kern")` |
-
 | `ord(ch)` / `chr(code)` | Преобразование кода ASCII/Unicode | `ord("A")`, `chr(65)` |
-
 | `swap(a, b)` | Меняет местами значения двух переменных или элементов массива | `swap(arr[0], arr[1])` |
-
 | `read_file(path)` | Считывает весь текстовый файл UTF-8 в строку | `read_file("in.txt")` |
-
 | `write_file(path, text)` | Записывает текст в файл (перезаписывает) | `write_file("out.txt", "42")` |
-
 | `append_file(path)` | Добавляет текст в файл | `append_file("script.krn", "make int num = 32")` |
 
 ---
